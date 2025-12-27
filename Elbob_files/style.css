@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital@1&display=swap');
+
+* {
+    font-family: 'Ubuntu', sans-serif;
+}
+body{
+    background-image:linear-gradient(black,#10143e);
+    height: 96vh;
+    direction: rtl;
+}
+
+.one{
+direction: ltr;
+color: slategray;
+margin-top: 23px;
+margin-left: 23px;
+}
+a{
+    text-decoration: none;
+    margin-left: 180px;
+    direction: rtl;
+    color: dimgray;
+
+}
+.two{
+    color: #ddd;
+    direction: ltr;
+    margin-top: 220px;
+    line-height: 3;
+    white-space: break-spaces;
+    margin-left: 10px;
+}
+input{
+    color: #ddd;
+    margin-right: 88%;
+    margin-top: 50px;
+    background-color: red;
+    padding: 4px;
+    text-align: center;
+    width: 114px;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 36px;
+    font-size: 15.5px;    
+}
+.four{
+    margin-top: 50px;
+    border: 1px solid #6c7676f0;
+    margin-right: 74%;
+    text-align: center;
+    background-color: #dfcdcdc4;
+    position: absolute;
+    width: 100px;
+    padding: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #180808;
+}
+.container{
+    /* background-image: linear-gradient(to right, #01022de5 30%,#00000088),url(man.jpg); */
+    background-image:  linear-gradient(to right, #01022dab 30%,#00000029),url(man.jpg);
+    width: 23%;
+    background-repeat: round;
+    height: 400px;
+    margin-top: -250px;
+    margin-right: 130px;
+}
